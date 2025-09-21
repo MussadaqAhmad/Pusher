@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "588166289788",
+    "project_id": "pusher-beams-920eb",
+    "storage_bucket": "pusher-beams-920eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588166289788:android:0fc2511a9e3fc31b87acf9",
+        "android_client_info": {
+          "package_name": "com.example.pusher"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfCKf3RGzEDDZU1onF1z7iP6zL9wAtAHs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
